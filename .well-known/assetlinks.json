@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.thedppatel.twa",
+        "sha256_cert_fingerprints": ["5B:C0:D4:0F:95:59:11:94:CD:90:DC:44:3D:94:B8:A4:A2:16:BF:2B:8B:D2:DA:DE:7A:0C:9E:B4:7A:62:62:55"]
+      }
+    }]
